@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classwork Form</title>
+    <link rel="stylesheet" href="classwork1.css">
+</head>
+<body>
+    <form method="post" action="#" autocomplete="off">
+        <h2>Step 1: Your details</h2>
+        <table>
+            <tr>
+                <td><label for="firstname">Name</label></td>
+                <td>
+                    <input type="text" id="firstname" name="fullname" placeholder="First and last name">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="email">Email</label></td>
+                <td>
+                    <input type="email" id="email" name="email" placeholder="example@domain.com">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="phone">Phone</label></td>
+                <td>
+                    <input type="tel" id="phone" name="phone" placeholder="Eg. +33780261114">
+                </td>
+            </tr>
+        </table>
+
+        <h2>Step 2: Delivery address</h2>
+        <table>
+            <tr class="address-row">
+                <td><label for="address">Address</label></td>
+                <td>
+                    <textarea id="address" name="address" rows="4" placeholder="Street, city, country"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="post_code">Post code</label></td>
+                <td>
+                    <input type="text" id="post_code" name="post_code" placeholder="Eg. 75000">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="country">Country</label></td>
+                <td>
+                    <input type="text" id="country" name="country" placeholder="Eg. France">
+                </td>
+            </tr>
+        </table>
+
+        <h2>Step 3: Card details</h2>
+        <table>
+            <tr>
+                <td colspan="2" class="card-type">
+                    <span>Card type</span>
+                    <div class="card-options">
+                        <label class="card-option">
+                            <input type="radio" name="card_type" value="VISA">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaGEiWhHOUTqW09dQgOo5NI74h2aWodMdm69rYk3zZjA&s=10" alt="">
+                            VISA
+                        </label>
+                        <label class="card-option">
+                            <input type="radio" name="card_type" value="AmEx">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLgcrbjFV7tJFdoCjViXrhn_OQfNmP9Yr35-sQHIMUGA&s=10" alt="">
+                            AmEx
+                        </label>
+                        <label class="card-option">
+                            <input type="radio" name="card_type" value="Mastercard">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjwaWToCg30AVCuKIlOZVsrOGeBvfBQb9HbVnsVDo7rA&s=10" alt="">
+                            Mastercard
+                        </label>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="card_number">Card number</label></td>
+                <td>
+                    <input type="text" id="card_number" name="card_number" placeholder="1234 5678 9012 3456">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="security_code">Security code</label></td>
+                <td>
+                    <input type="text" id="security_code" name="security_code" maxlength="4" placeholder="123">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="name_on_card">Name on card</label></td>
+                <td>
+                    <input type="text" id="name_on_card" name="name_on_card" placeholder="Exact name as on the card">
+                </td>
+            </tr>
+        </table>
+        <input type="button" value="BUY IT!" class="buy-button">
+    </form>
+</body>
+</html>
